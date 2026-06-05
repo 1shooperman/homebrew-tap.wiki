@@ -14,6 +14,14 @@ A [tap](https://docs.brew.sh/Taps) is a third-party Homebrew repository. Tapping
 brew tap 1shooperman/tap
 ```
 
+## Trusting this tap
+
+Homebrew may warn that this tap is untrusted. To silence it:
+
+```sh
+brew trust --tap 1shooperman/tap
+```
+
 ## Available Formulae
 
 ### cli-tools
